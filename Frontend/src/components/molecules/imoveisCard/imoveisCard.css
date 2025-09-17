@@ -1,0 +1,55 @@
+.imoveis-card {
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 16px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.imoveis-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.imoveis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.imoveis-descricao {
+  margin: 0;
+  color: #333;
+  font-size: 18px;
+}
+
+.imoveis-data {
+  background-color: #007bff;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.imoveis-info {
+  margin-bottom: 16px;
+}
+
+.imoveis-info p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.imoveis-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.imoveis-actions .btn {
+  flex: 1;
+}

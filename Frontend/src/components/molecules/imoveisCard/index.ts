@@ -1,0 +1,1 @@
+export { ImoveisCard } from './imoveisCard'

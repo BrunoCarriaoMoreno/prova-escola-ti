@@ -1,0 +1,1 @@
+export { ImoveisList } from './imoveisList'
